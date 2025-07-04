@@ -1,5 +1,5 @@
 # Similar-Images-Recommender
-This is an image extractor engine which was made using the help of this [medium](https://github.com/luchonaveiro/image-search-engine/blob/master) post . 
+This is an image extractor engine
 
 ## Requirements
 - pandas
